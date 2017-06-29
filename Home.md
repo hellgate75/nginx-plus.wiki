@@ -34,7 +34,7 @@ If you need more information abuout Docker Image configuration, please refer to 
 Our philosophy is to define out of the box essential artefacts, useful to define and test specific scenario. Nginx™ Plus® provides many new features for Proxying, Balancing, Health Checking application urls, and many others you can find on the Nginx™ site : [Nginx™ Plus® product site](https://www.nginx.com/products/) and into the [Administration Guide](https://www.nginx.com/resources/admin-guide/).
 
 
-## What you can do with this image?
+## What are you allowed to do with this docker image?
 
 There are not limitation except the software provider ones. Please visit [product page](https://www.nginx.com/products/) and check yourself about limitations.
 
