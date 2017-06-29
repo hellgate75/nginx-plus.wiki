@@ -26,6 +26,9 @@ Use one of the accelerators:
 1. Build the image and use volumes or the URL to define configuration (accordingly to orchestration level you are using)
 2. Alternatively you can download directly the docker image from [Image Docker Hub](https://hub.docker.com/r/hellgate75/nginx-plus/) and follow upstanding suggestions.
 
+To download our built image you can run following command :
+> docker pull hellgate75/nginx-plus
+
 If you need more information abuout Docker Image configuration, please refer to [GitHub Repository Landing Page](https://github.com/hellgate75/nginx-plus)
 
 
