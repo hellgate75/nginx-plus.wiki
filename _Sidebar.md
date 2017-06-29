@@ -1,0 +1,8 @@
+### Useful links :
+
++ [Docker build instruction](https://docs.docker.com/engine/reference/builder/#usage)
++ [docker build command](https://docs.docker.com/engine/reference/commandline/build/)
++ [Nginx™ Plus® Administration Guide](https://www.nginx.com/resources/admin-guide/)
++ [Nginx™ Plus® Configuration](https://www.nginx.com/resources/admin-guide/configuration-files/)
++ [Nginx™ Plus® Runtime control](https://www.nginx.com/resources/admin-guide/processes-and-runtime-control/)
++ [Nginx™ Plus® Dynamic Modules](https://www.nginx.com/products/dynamic-modules/)
