@@ -9,4 +9,4 @@
 + [Nginx™ Plus® Runtime control](https://www.nginx.com/resources/admin-guide/processes-and-runtime-control/)
 + [Nginx™ Plus® Dynamic Modules](https://www.nginx.com/products/dynamic-modules/)
 + [Our Nginx™ Plus® Docker Image on Docker Hub](https://hub.docker.com/r/hellgate75/nginx-plus/)
-+ [Docker™ push command, to download images from hub](https://docs.docker.com/engine/reference/commandline/push/)
++ [Docker™ pull command, to download images from hub](https://docs.docker.com/engine/reference/commandline/pull/)
