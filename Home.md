@@ -19,7 +19,7 @@ Here some outcome of the project:
 4. Almost all Nginx™ Plus® plugins installed (both official and community ones)
 
 
-## How you can achieve easy goals?
+## How can you achieve easily goals?
 
 Use one of the accelerators:
 
