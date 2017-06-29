@@ -29,14 +29,14 @@ Use one of the accelerators:
 If you need more information abuout Docker Image configuration, please refer to [GitHub Repository Landing Page](https://github.com/hellgate75/nginx-plus)
 
 
-## Our Philosophy
-
-Our philosophy is to define out of the box essential artefacts, useful to define and test specific scenario. Nginx™ Plus® provides many new features for Proxying, Balancing, Health Checking application urls, and many others you can find on the Nginx™ site : [Nginx™ Plus® product site](https://www.nginx.com/products/) and into the [Administration Guide](https://www.nginx.com/resources/admin-guide/).
-
-
 ## What are you allowed to do with this docker image?
 
 There are not limitation except the software provider ones. Please visit [product page](https://www.nginx.com/products/) and check yourself about limitations.
+
+
+## Our Philosophy
+
+Our philosophy is to define out of the box essential artefacts, useful to bake and test specific dockerised application scenarios. In this project we have made more resilient Nginx™ Plus®, with  bare dockerisation and a dynamic configuration option. Now, we try to focus on this product : Nginx™ Plus® provides many new features for Proxying, Balancing, Health Checking application urls, and many others you can find on the Nginx™ site : [Nginx™ Plus® product site](https://www.nginx.com/products/) and into the [Administration Guide](https://www.nginx.com/resources/admin-guide/). It has been re-designed specifically to serve Microservices and suite entire delivery process phases. We are sill evaluating this solution, so, right now, no feedback provided. 
 
 
 Best Regards,
