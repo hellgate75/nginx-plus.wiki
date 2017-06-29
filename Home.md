@@ -40,7 +40,8 @@ There are not limitation except the software provider ones. Please visit [produc
 
 ## Our Philosophy
 
-Our philosophy is to define out of the box essential artefacts, useful to bake and test specific dockerised application scenarios. In this project we have made more resilient Nginx™ Plus®, with  bare dockerisation and a dynamic configuration option. Now, we try to focus on this product : Nginx™ Plus® provides many new features for Proxying, Balancing, Health Checking application urls, and many others you can find on the Nginx™ site : [Nginx™ Plus® product site](https://www.nginx.com/products/) and into the [Administration Guide](https://www.nginx.com/resources/admin-guide/). It has been re-designed specifically to serve Microservices and suite entire delivery process phases. We are sill evaluating this solution, so, right now, no feedback provided. 
+Our philosophy is to define out of the box essential artefacts, useful to bake and test specific dockerised application scenarios. In this project we have defined a very resilient Nginx™ Plus®, with  bare dockerisation and a dynamic configuration option. This is image allows many custom configuration, such as the availability of code designed to plug your own license files and rebuild the apt-get repository, change configuration files, conf.d core files, certificates and replace html static code, for the landing pages. 
+Now, we try to focus on this product : Nginx™ Plus® provides many new features for Proxying, Balancing, Health Checking application urls, and many others you can find on the Nginx™ site : [Nginx™ Plus® product site](https://www.nginx.com/products/) and into the [Administration Guide](https://www.nginx.com/resources/admin-guide/). It has been re-designed specifically to serve Microservices and suite entire delivery process phases. We are sill evaluating this solution, so, right now, no feedback provided. 
 
 
 Best Regards,
