@@ -1,1 +1,44 @@
-Welcome to the nginx-plus wiki!
+# Nginx™ Plus® Wiki Pages
+
+Welcome to the Nginx™ Plus® wiki!
+
+Here some information about this project.
+
+
+## Why we create this project?
+
+This project has as goal to define a specific Nginx™ Plus® docker image, useful to test features of the software without DevOps charges. To scale containers and test cnfigurations without linking or connection NAS to the delivery environment. This container is easy to plug in all modern orchestration frameworks.
+
+
+## What does this project provide?
+
+Here some outcome of the project:
+1. Docker image files
+2. Customisable configuration
+3. Push URL, to upload your configuration into the container
+4. Almost all Nginx™ Plus® plugins installed (both official and community ones)
+
+
+## How you can achieve easy the goals?
+
+Use one of the accelerators:
+
+1. Build the image and use volumes or the URL to define configuration (accordingly to orchestration level you are using)
+2. Alternatively you can download directly the docker image from [Image Docker Hub](https://hub.docker.com/r/hellgate75/nginx-plus/) and follow upstanding suggestions.
+
+If you need more information abuout Docker Image configuration, please refer to [GitHub Repository Landing Page](https://github.com/hellgate75/nginx-plus)
+
+
+## Our Philosophy
+
+Our philosophy is to define out of the box essential artefacts, useful to define and test specific scenario. Nginx™ Plus® provides many new features for Proxying, Balancing, Health Checking application urls, and many others you can find on the Nginx™ site : [Nginx™ Plus® product site](https://www.nginx.com/products/) and into the [Administration Guide](https://www.nginx.com/resources/admin-guide/).
+
+
+## What you can do with this image?
+
+There are not limitation except the software provider ones. Please visit [product page](https://www.nginx.com/products/) and check yourself about limitations.
+
+
+Best Regards,
+
+[Fabrizio Torelli](https://www.linkedin.com/in/fabriziotorelli/)
