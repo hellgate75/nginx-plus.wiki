@@ -7,4 +7,4 @@
 + [Nginx™ Plus® Configuration](https://www.nginx.com/resources/admin-guide/configuration-files/)
 + [Nginx™ Plus® Runtime control](https://www.nginx.com/resources/admin-guide/processes-and-runtime-control/)
 + [Nginx™ Plus® Dynamic Modules](https://www.nginx.com/products/dynamic-modules/)
-+ [Nginx™ Plus® Our Docker Image](https://hub.docker.com/r/hellgate75/nginx-plus/)
++ [Our Nginx™ Plus® Docker Image on Docker Hub](https://hub.docker.com/r/hellgate75/nginx-plus/)
