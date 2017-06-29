@@ -16,7 +16,7 @@ Here some outcome of the project:
 1. Docker image files
 2. Customisable configuration
 3. Push URL, to upload your configuration into the container
-4. Almost all Nginx™ Plus® plugins installed (both official and community ones)
+4. Almost all Nginx™ Plus® dunamic modules installed (both official and community ones)
 
 
 ## How can you achieve easily goals?
