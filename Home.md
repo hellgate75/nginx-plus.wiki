@@ -5,7 +5,7 @@ Welcome to the Nginx™ Plus® wiki!
 Here some information about this project.
 
 
-## Why we create this project?
+## Why this project?
 
 This project has as goal to define a specific Nginx™ Plus® docker image, useful to test features of the software without DevOps charges. To scale containers and test cnfigurations without linking or connection NAS to the delivery environment. This container is easy to plug in all modern orchestration frameworks.
 
